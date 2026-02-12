@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Wayseville — Art Company</title>
+  <style>
+    body {
+      background: #0b0b16;
+      color: #f5f5f5;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 20px;
+    }
+
+    /* UNIVERSAL PULSE + GLOW ANIMATION */
+    .pulseGlow {
+      animation: pulseGlow 2s infinite alternate;
+    }
+
+    @keyframes pulseGlow {
+      0% {
+        transform: scale(1);
+        filter: drop-shadow(0 0 4px #32d4ff);
+      }
+      50% {
+        transform: scale(1.08);
+        filter: drop-shadow(0 0 15px #32d4ff);
+      }
+      100% {
+        transform: scale(1);
+        filter: drop-shadow(0 0 4px #32d4ff);
+      }
+    }
+
+    /* UI STYLES */
+    #logo {
+      width: 160px;
+      margin-bottom: 20px;
+    }
+
+    .section {
+      background: #181828;
+      padding: 20px;
+      border-radius: 12px;
+      max-width: 500px;
+      margin: 20px auto;
+      box-shadow: 0 0 20px rgba(0,0,0,0.4);
+    }
+
+    img.art {
+      width: 200px;
+      border-radius: 10px;
+      margin: 10px;
+    }
+
+    button {
+      background: #32d4ff;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      margin: 10px;
+    }
+
+    button:hover {
+      background: #26a9cc;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Logo with animation -->
+  <img id="logo" src="WayesVille.png" class="pulseGlow">
+
+  <div class="section pulseGlow">
+    <h1>Welcome to Wayseville</h1>
+    <p>A creative art company built on imagination, humor, and unique visuals.</p>
+  </div>
+
+  <div class="section pulseGlow">
+    <h2>Featured Art</h2>
+    <img src="iPhone.png" class="art pulseGlow">
+    <img src="A day.png" class="art pulseGlow">
+    <img src="Windows Wallpaper LIGHTA.png" class="art pulseGlow">
+  </div>
+
+  <div class="section pulseGlow">
+    <h2>Plans</h2>
+    <button class="pulseGlow" onclick="location.href='starter.html'">Starter Plan</button>
+    <button class="pulseGlow" onclick="location.href='premium.html'">Premium</button>
+    <button class="pulseGlow" onclick="location.href='vip.html'">VIP</button>
+  </div>
+
+  <div class="section pulseGlow">
+    <h2>Explore</h2>
+    <button class="pulseGlow" onclick="location.href='gallery.html'">Gallery</button>
+  </div>
+
+</body>
+</html>
